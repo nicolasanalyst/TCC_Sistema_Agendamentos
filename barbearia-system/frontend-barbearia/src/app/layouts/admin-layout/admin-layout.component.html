@@ -1,0 +1,56 @@
+<div class="app-shell">
+  <!-- Overlay para mobile -->
+  <div class="sidebar-overlay" [class.active]="!isCollapsed" (click)="toggle()"></div>
+  
+  <aside class="sidebar" [class.collapsed]="isCollapsed">
+    <div class="brand">
+      <button class="collapse-btn" (click)="toggle()">☰</button>
+      <span class="brand-text">🔧 ADMIN PANEL</span>
+    </div>
+
+    <nav class="nav">
+      <a routerLink="/admin" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeSidebarOnMobile()">
+        <span class="icon">📊</span>
+        <span class="label">Dashboard</span>
+      </a>
+      <a routerLink="/admin/usuarios" routerLinkActive="active" (click)="closeSidebarOnMobile()">
+        <span class="icon">👥</span>
+        <span class="label">Gerenciar Usuários</span>
+      </a>
+      <a routerLink="/admin/estabelecimentos" routerLinkActive="active" (click)="closeSidebarOnMobile()">
+        <span class="icon">🏪</span>
+        <span class="label">Estabelecimentos</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="logout" (click)="logout()">
+        <span class="logout-icon">🚪</span>
+        <span class="logout-text">Sair</span>
+      </button>
+    </div>
+  </aside>
+
+  <main class="content">
+    <header class="top-header">
+      <div class="header-left">
+        <button class="open-sidebar-btn" (click)="toggle()">
+          ☰ Menu
+        </button>
+      </div>
+      <div class="user-info">
+        <div class="avatar admin-avatar">
+          <span class="admin-icon" *ngIf="showCrownIcon; else showInitials">👑</span>
+          <ng-template #showInitials>{{ getUserInitials() }}</ng-template>
+        </div>
+        <div class="user-details">
+          <span class="user-name">{{ usuario.nome }}</span>
+          <span class="user-type">{{ usuario.tipo }}</span>
+        </div>
+      </div>
+    </header>
+    <div class="main-content">
+      <router-outlet></router-outlet>
+    </div>
+  </main>
+</div>

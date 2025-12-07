@@ -1,0 +1,231 @@
+.btn-entrar {
+  background: #5b6fd8;
+  color: white;
+  border: none;
+}
+
+.btn-entrar:hover {
+  background: #4f5acf;
+}
+
+.btn-cadastrar {
+  background: white;
+  color: #5b6fd8;
+  border: 2px solid #5b6fd8;
+}
+
+.btn-cadastrar:hover {
+  background: #f2f2f2;
+  color: #4f5acf;
+  border-color: #4f5acf;
+}
+
+.btn-voltar {
+  background: #5b6fd8;
+  color: white;
+  border: none;
+}
+
+.btn-voltar:hover {
+  background: #4f5acf;
+}
+/* === Tela Bem-Vindo === */
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Container principal */
+.bemvindo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  background: #f9f9f9;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+  padding: 20px;
+}
+
+/* Card central */
+.conteudo {
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.conteudo img {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+/* Botões */
+.botoes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  padding: 10px 0;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.2s ease;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.btn.branco {
+  background: white;
+  border: 2px solid #5b6fd8;
+  color: #5b6fd8;
+}
+
+.btn.branco:hover {
+  background: #f2f2f2;
+}
+
+.btn.azul {
+  background: #5b6fd8;
+  color: white;
+  border: none;
+}
+
+.btn.azul:hover {
+  background: #4f5acf;
+}
+
+/* === Tela de Login === */
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  background: #f9f9f9;
+  color: #111;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 340px;
+  padding: 30px 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-box h2 {
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  width: 80%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1.5px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-box input:focus {
+  border-color: #5b6fd8;
+}
+
+.login-box button {
+  width: 80%;
+  margin: 10px auto 0 auto;
+  padding: 10px 0;
+  background: #5b6fd8;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: block;
+}
+
+.login-box button:hover {
+  background: #4f5acf;
+}
+
+/* Botão de voltar */
+.voltar {
+  background: transparent;
+  border: none;
+  color: #5b6fd8;
+  font-size: 16px;
+  cursor: pointer;
+  float: left;
+  font-weight: 600;
+}
+
+.erro {
+  color: #ff4d4d;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* === Responsividade === */
+@media (max-width: 600px) {
+  .conteudo {
+    max-width: 90%;
+    padding: 30px 15px;
+    border-radius: 15px;
+  }
+
+  .conteudo img {
+    width: 140px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+  }
+
+  .btn {
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+
+  .login-box {
+    max-width: 90%;
+    padding: 25px 15px;
+  }
+}
